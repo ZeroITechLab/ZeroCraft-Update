@@ -1,16 +1,12 @@
 {
-  "version": "1.0.7",
+  "version": "1.0.0",
   "release_date": "05-11-2026",
-  "download_url_setup": "https://github.com/ZeroCraftIT/ZeroCraft-Update/releases/download/v1.0.7/ZeroCraft_Setup_v1.0.7_NoDotNet.exe",
+  "download_url_setup": "https://github.com/ZeroITechLab/ZeroCraft-Update/releases/download/V1.0.0/ZeroCraft_Setup_v1.0.0.exe",
   "content": [
-            "Chỉnh sửa giao diện Dashboard, Quản lý bản quyền, UWP Apps ",
-            "Cập nhật thuật toán Tối ưu mới cho Gaming",
-            "Cập nhật và bổ sung thêm tính năng mới cho WSAP",
-            "Tối ưu lại toàn bộ thuật toán trong WSAP, khắc phục một số lỗi còn tồn đọng, hỗ trợ đầy đủ: Unattend và Driver.",
-            "Chỉnh sửa lại thuật toán WSAP: Tự động phát hiện Bitlocker và Secure Boot",
-            "Chỉnh sửa lại thuật toán của UWP Apps",
-            "Sửa lỗi thuật toán tối ưu cho Gaming làm đen nền Explorer trên Windows 25H2, 26H2 gây lag máy"
-        ],
+      "Ra mắt phiên bản hoàn thiện đầu tiên (v1.0.0) của ZeroCraft — bộ công cụ hỗ trợ IT Helpdesk & tối ưu Windows.",
+      "Tích hợp đầy đủ các tính năng thiết yếu: chuẩn hóa hệ thống, quản lý ổ đĩa, mạng & IP/Subnet, sao lưu dữ liệu và bảo mật.",
+      "Giao diện Pastel Sunset Mist hiện đại, trực quan cùng logo pha lê ZeroCraft."
+    ],
   "size": "114 MB",
   "is_critical": false
 }
