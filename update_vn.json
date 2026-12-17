@@ -2,12 +2,12 @@
   "version": "1.0.0",
   "release_date": "17-12-2026",
   "download_url_setup": "https://github.com/ZeroITechLab/ZeroCraft-Update/releases/download/V1.0.0/ZeroCraft_Setup_v1.0.0.exe",
-  "sha256": "1DE36132D5DDBCBA3BBF68714AA981A2B1C1443E8EE67CCC7C591AE6FCCCE78B",
+  "sha256": "D4F3E89BC66956B11413B4783BBD7A3222449BA141737C2D210B9D1A2483558D",
   "content": [
     "Ra mắt phiên bản hoàn thiện đầu tiên (v1.0.0) của ZeroCraft — bộ công cụ hỗ trợ IT Helpdesk & tối ưu Windows.",
     "Tích hợp USB Zero Touch (GUI Pha Desktop, tự đọc BIOS/OEM, Két Admin AES-256, Windows Update tự động), QR Wi-Fi chuẩn ISO-18004 và test Webcam trực tiếp.",
     "Giao diện Pastel Sunset Mist 6 nhóm trực quan, hỗ trợ song ngữ VN/EN hoàn chỉnh và đã kiểm thử ổn định toàn bộ 37 tab."
   ],
-  "size": "338.7 MB",
+  "size": "353.9 MB",
   "is_critical": false
 }
